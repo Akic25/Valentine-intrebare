@@ -1,0 +1,70 @@
+body{
+  background-color: ffdde1;
+  height : 100vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  overflow: hidden;
+}
+.card{
+  background-color: lightpink ;
+  padding: 20px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:inset;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+h1 {
+  background-color: #ffb7c5;
+  color: darkviolet;
+  margin: 0;
+  font-size: 2rem;
+  padding: 15px 30px;
+  text-align: center;
+ }
+img {
+  max-width: 200px;
+  height:auto;
+
+}
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease; 
+  font-weight: bold;
+  margin: 10px;
+}
+.but-grp{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+   width: 100%;
+   margin-top: 20px;
+}
+.btn-yes {
+  background-color: darkviolet;
+  color: white;
+  box-shadow: 0 4px 10px rgba(148, 0, 211, 0.3);
+}
+.btn-yes:hover{
+  transform: scale(1.2);
+  background-color: #7b00b3;
+}
+.btn-no{
+  background-color: aquamarine;
+  color : white;
+}
+.btn-no:hover{
+  transform : scale(1.2);
+  background-color: aqua;
+}
+
